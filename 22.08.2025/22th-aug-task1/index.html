@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Task 1</title>
+    <style>
+      .container {
+        display: flex;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 10px;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 10px;
+        width: 825px;
+      }
+      .part1 {
+        border-radius: 5px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 350px;
+        border: 1px solid black;
+        background-color: lightcyan;
+        height: 330px;
+        padding: 15px;
+      }
+      .heading {
+        background-color: lightgreen;
+        padding: 10px;
+        font-size: 16px;
+        font-weight: bold;
+      }
+      .subheading {
+        background-color: rgb(255, 166, 0);
+        padding: 10px;
+        font-weight: normal;
+      }
+      .paragraph {
+        background-color: rgb(232, 180, 82);
+        padding: 10px;
+        font-size: small;
+      }
+      .input {
+        background-color: rgb(235, 103, 169);
+        padding: 10px;
+        color: white;
+      }
+      #text {
+        padding: 10px;
+        border: 1px solid black;
+        border-radius: 5px;
+        margin-top: 5px;
+      }
+      .part2 {
+        flex: 1;
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+      }
+      .photo {
+        width: 275px;
+        height: 200px;
+        background-color: lightgray;
+        border: 20px solid lightgreen;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5px;
+      }
+      .part3 {
+        margin-top: 20px;
+        background-color: burlywood;
+        color: white;
+        padding: 15px;
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+        border-radius: 5px;
+        width: 825px;
+        font-size: small;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      .part1 > div {
+        border-radius: 5px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="part1">
+        <div class="heading">Your Main Heading Here</div>
+        <div class="subheading">A catchy Subheading</div>
+        <div class="paragraph">
+          This is the main paragraph where you can describe your content in
+          detail. It's designed to be easily readable and informative, adapting
+          its layout nicely on various screen sizes. Feel free to expand on this
+          text with more information relevant to your page.
+        </div>
+        <div class="input">Fill the Input below</div>
+        <input id="text" type="text" placeholder="Enter your text here..." />
+      </div>
+      <div class="part2">
+        <div class="photo">Your Photo Here</div>
+      </div>
+    </div>
+    <div class="part3">
+      This conclusion wraps up to the main content and provides a final thought
+      or call to action. It spans the full width,offering a clear distinction
+      from the two-column layout above. You can customize its appearance and
+      content to fit your specific needs.
+    </div>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Demo</title>
+    <style>
+      .container{
+    border: 1px solid violet;
+    display: grid;
+    grid-template-rows: repeat(5,120px);
+    margin: auto;
+    padding: 30px;
+    width:490px;
+    height:550px;
+    border-radius: 8px;
+    row-gap: 8px;  
+    place-items: center; 
+}
+.product{
+    background-color: lightgray;
+    color: blue;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 3px;
+    height: 155px;
+    display: grid;
+    place-items: center;   
+  
+}
+.awesome-product{
+    background-color: lightblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blue;
+    margin-right: 120px;
+    height: 135px;
+    width: 350px;
+    font-size:30px ;
+    display: grid;
+    place-items: center;
+    margin-left: 8px;
+
+}
+.gadget{
+    background-color: blue;
+    color: white;
+    border-radius: 8px;
+    height: 60px;
+    width: 475px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    display: grid;
+    place-items: center;
+}
+.paragraph{
+    background-color: rgb(77, 77, 245);
+    border-radius: 8px;
+    padding: 9px;
+    height: 155px;
+    width: 460px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    place-items: center;
+}
+.price{
+    background-color: red;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    border-radius: 55px;
+    height: 60px;
+    width: 475px;
+}
+.cart{
+    background-color: lightgreen;
+    color: white;
+    border-radius: 8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    display: grid;
+    place-items: center;
+    height: 65px;
+    width: 475px;
+    margin-bottom: 100px;
+}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div>
+      <div class="product">
+        <div class="awesome-product">Awesome Product</div>
+      </div>
+    </div>
+      <div class="gadget">Ultimate Gadget Pro</div>
+      <div class="paragraph">
+        <p>
+          Experience next-level performance with our Ultimate Gadget Pro.
+          Featuring cutting-edge technology and sleek design,it's perfect
+          for both work and Play. Long-lasting battery and intuitive interface
+          make it a must-have.
+        </p>
+      </div>
+      <div class="price">$299.99</div>
+      <div class="cart">Add to Cart</div>
+    </div>
+  </body>
+</html>

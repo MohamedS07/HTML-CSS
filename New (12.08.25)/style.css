@@ -1,0 +1,17 @@
+ul > li {
+    list-style-type: none;
+    margin-right: 10px;
+    background-color: rgb(121, 158, 232);
+    color: wheat;
+    border: 1px solid black;
+}
+/* header{
+    background-color: navy;
+    padding: 20px;
+} */
+ul{
+    display: flex;
+    padding: 10px;
+    border: 1px solid black;
+
+}

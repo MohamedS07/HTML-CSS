@@ -1,0 +1,23 @@
+nav{
+    margin: auto;
+    width: 500px;
+    height: 120px;
+    display: flex;
+    border: 1px solid black;
+    color: white;
+    justify-content: flex-end;
+}
+.section-b-logo{
+    background-color: rgb(202,63,63);
+    flex-basis: 250px;
+}
+.menu-items{
+    background-color: rgb(88,102,252);
+ 
+}
+.actions{
+    background-color: rgb(90,252,3);
+   
+
+
+}

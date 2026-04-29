@@ -1,0 +1,37 @@
+      header{
+        border-width: 1px;
+        border-color: black;
+        border-style: solid;
+        background-color: lightblue;
+      }
+      main{
+        background-color: lightyellow;
+        border-style: dashed;
+        border-width: 1px;
+        padding: 15px;
+        border-color: black;
+      }
+      footer{
+        border-width: 1px;
+        border-color: black;
+        border-style: solid;
+        padding: 5px;
+        background-color: lightblue;
+      }
+      .heading{
+        color: blue;
+        padding-left: 20px;
+        padding-top: 15px;
+      }
+      .art_head{
+        color: brown;
+      }
+      .foot_head{
+        color: blue;
+      }
+      .add_head{
+        color: blue;
+      }
+      .cont_head{
+        color: blue;
+      }

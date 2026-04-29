@@ -1,0 +1,59 @@
+.parent{
+    margin: auto;
+    display: flex;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.child{
+width: fit-content;
+height: fit-content;
+background-color: cornflowerblue;
+color: white;
+padding: 10px;
+border: 1px solid black;
+/* margin-right: 10px; */
+}
+.left-top{
+    justify-content: start;
+    align-items: start;
+}
+.center-top{
+    justify-content: center;
+    align-items: start;
+}
+.right-top{
+    justify-content: end;
+    align-items: start;
+}
+.left-center{
+    justify-content: start;
+    align-items: start;
+}
+.left-start{
+    justify-content: start;
+    align-items: center;
+}
+.center{
+    justify-content: center;
+    align-items: center;
+}
+.right-middle{
+    justify-content: end;
+    align-items: center;
+}
+.left-bottom{
+    justify-content: start;
+    align-items: end;
+}
+.center-bottom{
+    justify-content: center;
+    align-items: end;
+}
+.left-bottom-last{
+    justify-content: end;
+    align-items: end;
+}

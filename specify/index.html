@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Specificity</title>
+    <style>
+      #section-b {
+        color: pink;
+      }
+      .batch-5 {
+        color: lightblue;
+      }
+      div {
+        color: rgb(229, 255, 0);
+      }
+      header span{
+        color: rgb(193,153,97);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div id="section-b" class="batch-5">
+        <span>Hello World</span>
+      </div>
+    </header>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+TECH
+
+VS CODE INSTALLED
+
+1.Internet basics
+2.Balamce CLI commands
+3.Python installation (to check)
+
+*Web Client
+*Web Server
+*Browsers
+*DNS
+*IP Address
+*Domain Naming
+*Domain Providers
+
+Tommorrow :
+1.How the browser works ?

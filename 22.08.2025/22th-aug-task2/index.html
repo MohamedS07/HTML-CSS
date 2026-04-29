@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex and Grid Task</title>
+    <style>                           
+      h2 {
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: gray;
+      }
+      .flex {
+        text-align: center;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        padding-top: 25px;
+        padding-right: 50px;
+        padding-left: 50px;
+        margin-top: 80px;
+        flex-wrap: wrap;
+      }
+      .flex-content {
+        flex: 1;
+        width: 250px;
+      }
+      .flex-content img {
+        height: 80px;
+        width: 80px;
+        border-radius: 50px;
+        object-fit: cover;
+        margin-bottom: 15px;
+      }
+      .flex-content p {
+        font-size: 20px;
+        line-height: 2;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+      h3 {
+        font-weight: bold;
+        font-size: 20px;
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+      }
+      .role {
+        color: grey;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+      .grid-photos {
+        display: grid;
+        place-items: center;
+        column-gap: 0;
+        grid-template-columns: repeat(4, 495px);
+      }
+      .grid-photos img {
+        margin-top: 175px;
+        height: 500px;
+        width: 494px;
+        background-position: center;
+        background-size: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Client Testimonials</h2>
+    <div class="flex">
+      <div class="flex-content">
+        <img
+          src="./assets/stefan-stefancik-QXevDflbl8A-unsplash.jpg"
+          alt="profile"
+        />
+        <p>
+          We put our trust in Sunnyside and they delivered, making sure our
+          needs were met and deadlines were always hit.
+        </p>
+        <h3>Emily R.</h3>
+        <p class="role">Marketing Director</p>
+      </div>
+      <div class="flex-content">
+        <img
+          src="./assets/ben-den-engelsen-YUu9UAcOKZ4-unsplash.jpg"
+          alt="profile"
+        />
+        <p>
+          Sunnyside's enthusiasm coupled with their keen interest in our brand's
+          success made it a satisfying and enjoyable experience.
+        </p>
+        <h3>Thomas S.</h3>
+        <p class="role">Chief Operating Officer</p>
+      </div>
+      <div class="flex-content">
+        <img
+          src="./assets/diego-hernandez-MSepzbKFz10-unsplash.jpg"
+          alt="profile"
+        />
+        <p>
+          Incredible end result! Dur sales increased over 400% when we worked
+          with Sunnyside. Highly recommended!
+        </p>
+        <h3>Jennie F.</h3>
+        <p class="role">Business Owner</p>
+      </div>
+    </div>
+    <div class="grid-photos">
+      <div class="grid-img"><img src="./assets/Bottle.jpg" alt="bottle" /></div>
+      <div class="grid-img"><img src="./assets/orange.jpg" alt="orange" /></div>
+      <div class="grid-img">
+        <img src="./assets/Ice Cream.jpg" alt="ice cream" />
+      </div>
+      <div class="grid-img">
+        <img src="./assets/Biscuit.jpg" alt="cookies" />
+      </div>
+    </div>
+  </body>
+</html>

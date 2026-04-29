@@ -1,0 +1,17 @@
+/* #my-paragraph{
+    background-color: yellow;
+}
+.default-design{
+    background-color: lightblue;
+    color: rgb(0, 0, 0);
+} */
+ p{
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    margin: 40px;
+
+ }
